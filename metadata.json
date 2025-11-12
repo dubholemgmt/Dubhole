@@ -1,0 +1,9 @@
+{
+  "name": "Event Manager Pro",
+  "description": "A professional B2B platform for managing music events, leveraging AI for efficiency in contracting, marketing, and logistics. Features include a promoter dashboard, a marketplace for artists and suppliers, AI-powered tools, and secure chat.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
